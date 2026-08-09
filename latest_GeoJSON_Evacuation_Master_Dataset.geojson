@@ -1,0 +1,2746 @@
+{
+  "type": "FeatureCollection",
+  "name": "Ultimate_Scenario_5151_Master_Research_Reference_Dataset",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "scopus_journal_benchmark_metadata": {
+    "journal_title": "Computers, Environment and Urban Systems",
+    "indexing_status": "Scopus Q1 Indexed",
+    "e_issn": "0198-9715",
+    "article_type": "Original Research Article",
+    "target_page_budget": 22,
+    "estimated_word_count": 8500,
+    "section_schema": [
+      {
+        "section_number": "1.0",
+        "title": "Introduction & Research Background",
+        "page_range": "pp. 1-3",
+        "target_words": 1100
+      },
+      {
+        "section_number": "2.0",
+        "title": "Literature Review & Theoretical Foundations",
+        "page_range": "pp. 3-6",
+        "target_words": 1500
+      },
+      {
+        "section_number": "3.0",
+        "title": "Methodology & 5,000-Agent Architecture",
+        "page_range": "pp. 6-10",
+        "target_words": 1800
+      },
+      {
+        "section_number": "4.0",
+        "title": "Spatial Data Pipeline & GeoJSON Layering",
+        "page_range": "pp. 10-13",
+        "target_words": 1200
+      },
+      {
+        "section_number": "5.0",
+        "title": "Simulation Results & Comparative Analysis",
+        "page_range": "pp. 13-18",
+        "target_words": 1700
+      },
+      {
+        "section_number": "6.0",
+        "title": "Discussion & Limitations",
+        "page_range": "pp. 18-20",
+        "target_words": 800
+      },
+      {
+        "section_number": "7.0",
+        "title": "Conclusion & Data Availability Statement",
+        "page_range": "pp. 20-22",
+        "target_words": 400
+      }
+    ]
+  },
+  "analytical_tables_and_findings": {
+    "simulation_comparison_metrics": {
+      "timesteps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "scenario_a": {
+        "stability": [
+          68.42,
+          65.53469427953154,
+          62.88907541524028,
+          60.21921194256321,
+          56.49633865011067,
+          53.556345217220326,
+          51.46168512620295,
+          48.486973891661165,
+          45.51221024562602,
+          43.597024017434386,
+          40.984632922875015,
+          38.82370809857189,
+          36.936784908626414,
+          33.82468790213689,
+          31.51003286699479,
+          29.41508498830361,
+          26.51486755186623,
+          24.165698933038108,
+          20.696790369791515,
+          18.19
+        ],
+        "anxiety": [
+          69.53,
+          70.96141048435699,
+          72.01530551528353,
+          72.79966889132321,
+          73.02644340288977,
+          73.6540467374816,
+          74.09180836871207,
+          75.00713666786567,
+          75.48308548687054,
+          75.82108795339117,
+          77.69722519081843,
+          78.94447531587511,
+          80.40692339990821,
+          82.27350288665227,
+          83.68929985674878,
+          84.66938403573486,
+          84.85823474303321,
+          85.49723628724463,
+          86.05937902942107,
+          86.35
+        ],
+        "non_compliance_pct": [
+          29.68,
+          31.12,
+          33.15,
+          36.18,
+          41.55,
+          43.88,
+          46.12,
+          49.33,
+          53.05,
+          56.88,
+          60.12,
+          63.45,
+          66.88,
+          70.16,
+          73.12,
+          75.88,
+          78.12,
+          79.95,
+          81.33,
+          82.31
+        ]
+      },
+      "scenario_b": {
+        "stability": [
+          81.52,
+          81.80613355492703,
+          82.16012923070319,
+          82.22628777206798,
+          82.64834259132122,
+          83.00663838845648,
+          83.06735096338664,
+          83.53635470275185,
+          83.60990419651218,
+          83.866245937531,
+          84.0297440081656,
+          84.60784172767634,
+          84.53797541628931,
+          84.6113433606566,
+          85.12338173681547,
+          85.06687345250435,
+          85.55132953925072,
+          85.50604948141803,
+          85.89077209266524,
+          86.51
+        ],
+        "anxiety": [
+          15.58,
+          15.20143410233362,
+          14.719366502599398,
+          14.290379337591933,
+          14.06125258223942,
+          13.695624002857082,
+          13.152798987841967,
+          12.880353289789202,
+          12.476163602504762,
+          12.085488024539488,
+          11.936139560550842,
+          11.843803656646596,
+          11.506417396089004,
+          11.496464365581401,
+          10.918025489591026,
+          11.082190250437522,
+          10.808704706823818,
+          10.540099264953414,
+          10.289176077653549,
+          9.59
+        ],
+        "compliance_pct": [
+          94.09,
+          94.38,
+          94.66,
+          94.93,
+          95.18,
+          95.42,
+          95.64,
+          95.83,
+          96.01,
+          96.18,
+          96.33,
+          96.48,
+          96.63,
+          96.77,
+          96.93,
+          97.09,
+          97.27,
+          97.47,
+          97.68,
+          98.2
+        ]
+      }
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.19,
+              28.6
+            ],
+            [
+              77.228,
+              28.6
+            ],
+            [
+              77.228,
+              28.628
+            ],
+            [
+              77.19,
+              28.628
+            ],
+            [
+              77.19,
+              28.6
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "Spatial Governance Zone Polygon",
+        "zone_id": "ZONE_A",
+        "zone_name": "Zone A (Core)",
+        "target_population": 2500,
+        "assigned_agents": 2250,
+        "compliance_pct_scenario_a": 17.69,
+        "compliance_pct_scenario_b": 98.2,
+        "age_gated_containment": "18-50 Female Cohort Active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.15,
+              28.56
+            ],
+            [
+              77.26,
+              28.56
+            ],
+            [
+              77.26,
+              28.66
+            ],
+            [
+              77.15,
+              28.66
+            ],
+            [
+              77.15,
+              28.56
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "Spatial Governance Zone Polygon",
+        "zone_id": "ZONE_B",
+        "zone_name": "Zone B (Transit)",
+        "target_population": 1750,
+        "assigned_agents": 1750,
+        "compliance_pct_scenario_a": 17.69,
+        "compliance_pct_scenario_b": 98.2,
+        "age_gated_containment": "General Population Egress Corridor"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              77.1,
+              28.5
+            ],
+            [
+              77.3,
+              28.5
+            ],
+            [
+              77.3,
+              28.7
+            ],
+            [
+              77.1,
+              28.7
+            ],
+            [
+              77.1,
+              28.5
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "Spatial Governance Zone Polygon",
+        "zone_id": "ZONE_C",
+        "zone_name": "Zone C (Safe Assembly)",
+        "target_population": 750,
+        "assigned_agents": 1000,
+        "compliance_pct_scenario_a": 17.69,
+        "compliance_pct_scenario_b": 98.2,
+        "age_gated_containment": "Safe Assembly Area"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.211551,
+          28.605005
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C001",
+        "supervisor_id": "SUP001",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.637,
+          "C": 0.705,
+          "E": 0.589,
+          "A": 0.706,
+          "N": 0.545
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.221736,
+          28.611109
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C002",
+        "supervisor_id": "SUP002",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.646,
+          "C": 0.706,
+          "E": 0.597,
+          "A": 0.677,
+          "N": 0.516
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.204639,
+          28.607271
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C003",
+        "supervisor_id": "SUP003",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.647,
+          "C": 0.706,
+          "E": 0.582,
+          "A": 0.649,
+          "N": 0.52
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.205447,
+          28.643227
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C004",
+        "supervisor_id": "SUP004",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.667,
+          "C": 0.706,
+          "E": 0.637,
+          "A": 0.683,
+          "N": 0.545
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.213514,
+          28.604877
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C005",
+        "supervisor_id": "SUP005",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.642,
+          "C": 0.714,
+          "E": 0.559,
+          "A": 0.697,
+          "N": 0.519
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.209032,
+          28.62211
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C006",
+        "supervisor_id": "SUP006",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.653,
+          "C": 0.687,
+          "E": 0.609,
+          "A": 0.706,
+          "N": 0.54
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.187035,
+          28.576523
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C007",
+        "supervisor_id": "SUP007",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.628,
+          "C": 0.716,
+          "E": 0.577,
+          "A": 0.685,
+          "N": 0.536
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.203461,
+          28.610466
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C008",
+        "supervisor_id": "SUP008",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.622,
+          "C": 0.701,
+          "E": 0.579,
+          "A": 0.693,
+          "N": 0.505
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.213476,
+          28.620647
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C009",
+        "supervisor_id": "SUP009",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.636,
+          "C": 0.691,
+          "E": 0.564,
+          "A": 0.66,
+          "N": 0.512
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.206988,
+          28.620167
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C010",
+        "supervisor_id": "SUP010",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.687,
+          "C": 0.685,
+          "E": 0.575,
+          "A": 0.693,
+          "N": 0.531
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.235374,
+          28.629685
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C011",
+        "supervisor_id": "SUP011",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.637,
+          "C": 0.729,
+          "E": 0.57,
+          "A": 0.709,
+          "N": 0.523
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.198631,
+          28.60774
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C012",
+        "supervisor_id": "SUP012",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.656,
+          "C": 0.671,
+          "E": 0.605,
+          "A": 0.671,
+          "N": 0.492
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.201744,
+          28.616033
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C013",
+        "supervisor_id": "SUP013",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.659,
+          "C": 0.69,
+          "E": 0.562,
+          "A": 0.686,
+          "N": 0.534
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.189098,
+          28.625248
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C014",
+        "supervisor_id": "SUP014",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.669,
+          "C": 0.691,
+          "E": 0.611,
+          "A": 0.66,
+          "N": 0.533
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.223229,
+          28.618819
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C015",
+        "supervisor_id": "SUP015",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.653,
+          "C": 0.698,
+          "E": 0.625,
+          "A": 0.667,
+          "N": 0.491
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.170752,
+          28.595623
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C016",
+        "supervisor_id": "SUP016",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.613,
+          "C": 0.688,
+          "E": 0.596,
+          "A": 0.691,
+          "N": 0.478
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.210548,
+          28.622344
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C017",
+        "supervisor_id": "SUP017",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.653,
+          "C": 0.694,
+          "E": 0.562,
+          "A": 0.67,
+          "N": 0.486
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.214627,
+          28.606107
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C018",
+        "supervisor_id": "SUP018",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.629,
+          "C": 0.701,
+          "E": 0.548,
+          "A": 0.681,
+          "N": 0.535
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.197591,
+          28.625499
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C019",
+        "supervisor_id": "SUP019",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.652,
+          "C": 0.712,
+          "E": 0.569,
+          "A": 0.696,
+          "N": 0.507
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.196233,
+          28.611798
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C020",
+        "supervisor_id": "SUP020",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.654,
+          "C": 0.689,
+          "E": 0.608,
+          "A": 0.676,
+          "N": 0.538
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.223157,
+          28.648
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C021",
+        "supervisor_id": "SUP021",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.653,
+          "C": 0.692,
+          "E": 0.574,
+          "A": 0.677,
+          "N": 0.523
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.232155,
+          28.650163
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C022",
+        "supervisor_id": "SUP022",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.615,
+          "C": 0.68,
+          "E": 0.571,
+          "A": 0.674,
+          "N": 0.541
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.20033,
+          28.629706
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C023",
+        "supervisor_id": "SUP023",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.659,
+          "C": 0.709,
+          "E": 0.571,
+          "A": 0.66,
+          "N": 0.504
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.145511,
+          28.571962
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C024",
+        "supervisor_id": "SUP024",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.608,
+          "C": 0.672,
+          "E": 0.6,
+          "A": 0.702,
+          "N": 0.548
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.219243,
+          28.619811
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C025",
+        "supervisor_id": "SUP025",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.646,
+          "C": 0.678,
+          "E": 0.556,
+          "A": 0.679,
+          "N": 0.526
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.209673,
+          28.612984
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C026",
+        "supervisor_id": "SUP026",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.653,
+          "C": 0.679,
+          "E": 0.53,
+          "A": 0.698,
+          "N": 0.515
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.219135,
+          28.618038
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C027",
+        "supervisor_id": "SUP027",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.627,
+          "C": 0.685,
+          "E": 0.571,
+          "A": 0.692,
+          "N": 0.506
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.20422,
+          28.619894
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C028",
+        "supervisor_id": "SUP028",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.642,
+          "C": 0.681,
+          "E": 0.596,
+          "A": 0.708,
+          "N": 0.508
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.229426,
+          28.63
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C029",
+        "supervisor_id": "SUP029",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.631,
+          "C": 0.683,
+          "E": 0.615,
+          "A": 0.709,
+          "N": 0.525
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.214796,
+          28.637444
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C030",
+        "supervisor_id": "SUP030",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.671,
+          "C": 0.694,
+          "E": 0.578,
+          "A": 0.67,
+          "N": 0.501
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.22852,
+          28.612093
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C031",
+        "supervisor_id": "SUP031",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.64,
+          "C": 0.68,
+          "E": 0.588,
+          "A": 0.704,
+          "N": 0.518
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.213357,
+          28.5911
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C032",
+        "supervisor_id": "SUP032",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.654,
+          "C": 0.718,
+          "E": 0.622,
+          "A": 0.656,
+          "N": 0.513
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.197146,
+          28.598485
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C033",
+        "supervisor_id": "SUP033",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.631,
+          "C": 0.716,
+          "E": 0.583,
+          "A": 0.671,
+          "N": 0.552
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.170282,
+          28.557427
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C034",
+        "supervisor_id": "SUP034",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.658,
+          "C": 0.685,
+          "E": 0.6,
+          "A": 0.692,
+          "N": 0.511
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.176822,
+          28.633171
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C035",
+        "supervisor_id": "SUP035",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.665,
+          "C": 0.722,
+          "E": 0.568,
+          "A": 0.693,
+          "N": 0.529
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.223431,
+          28.601553
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C036",
+        "supervisor_id": "SUP036",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.644,
+          "C": 0.713,
+          "E": 0.588,
+          "A": 0.679,
+          "N": 0.57
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.181293,
+          28.581208
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C037",
+        "supervisor_id": "SUP037",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.668,
+          "C": 0.701,
+          "E": 0.555,
+          "A": 0.677,
+          "N": 0.523
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.211933,
+          28.608115
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C038",
+        "supervisor_id": "SUP038",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.66,
+          "C": 0.692,
+          "E": 0.607,
+          "A": 0.666,
+          "N": 0.521
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.226227,
+          28.602448
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C039",
+        "supervisor_id": "SUP039",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.654,
+          "C": 0.697,
+          "E": 0.57,
+          "A": 0.652,
+          "N": 0.537
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.243519,
+          28.637175
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C040",
+        "supervisor_id": "SUP040",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.642,
+          "C": 0.697,
+          "E": 0.578,
+          "A": 0.678,
+          "N": 0.472
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.213599,
+          28.614101
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C041",
+        "supervisor_id": "SUP041",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.658,
+          "C": 0.699,
+          "E": 0.601,
+          "A": 0.669,
+          "N": 0.522
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.189138,
+          28.564811
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C042",
+        "supervisor_id": "SUP042",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.644,
+          "C": 0.695,
+          "E": 0.556,
+          "A": 0.685,
+          "N": 0.515
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.217969,
+          28.615362
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C043",
+        "supervisor_id": "SUP043",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.636,
+          "C": 0.706,
+          "E": 0.606,
+          "A": 0.671,
+          "N": 0.5
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.207329,
+          28.605534
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C044",
+        "supervisor_id": "SUP044",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.647,
+          "C": 0.709,
+          "E": 0.563,
+          "A": 0.687,
+          "N": 0.521
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.206762,
+          28.598376
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C045",
+        "supervisor_id": "SUP045",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.675,
+          "C": 0.706,
+          "E": 0.564,
+          "A": 0.708,
+          "N": 0.511
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.20604,
+          28.604672
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C046",
+        "supervisor_id": "SUP046",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.634,
+          "C": 0.7,
+          "E": 0.604,
+          "A": 0.683,
+          "N": 0.54
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.211232,
+          28.597258
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C047",
+        "supervisor_id": "SUP047",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.645,
+          "C": 0.707,
+          "E": 0.573,
+          "A": 0.694,
+          "N": 0.511
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.216255,
+          28.610706
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C048",
+        "supervisor_id": "SUP048",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.62,
+          "C": 0.71,
+          "E": 0.609,
+          "A": 0.695,
+          "N": 0.501
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.182651,
+          28.558747
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C049",
+        "supervisor_id": "SUP049",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.654,
+          "C": 0.72,
+          "E": 0.576,
+          "A": 0.683,
+          "N": 0.499
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.207298,
+          28.616374
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C050",
+        "supervisor_id": "SUP050",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.649,
+          "C": 0.696,
+          "E": 0.537,
+          "A": 0.7,
+          "N": 0.528
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.216691,
+          28.617072
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C051",
+        "supervisor_id": "SUP051",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.62,
+          "C": 0.704,
+          "E": 0.564,
+          "A": 0.676,
+          "N": 0.533
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.201207,
+          28.620465
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C052",
+        "supervisor_id": "SUP052",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.646,
+          "C": 0.715,
+          "E": 0.63,
+          "A": 0.675,
+          "N": 0.522
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.244575,
+          28.670693
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C053",
+        "supervisor_id": "SUP053",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.669,
+          "C": 0.718,
+          "E": 0.57,
+          "A": 0.685,
+          "N": 0.53
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.234093,
+          28.634836
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C054",
+        "supervisor_id": "SUP054",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.66,
+          "C": 0.715,
+          "E": 0.553,
+          "A": 0.678,
+          "N": 0.585
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.223734,
+          28.63774
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C055",
+        "supervisor_id": "SUP055",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.649,
+          "C": 0.674,
+          "E": 0.613,
+          "A": 0.677,
+          "N": 0.52
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.234219,
+          28.624452
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C056",
+        "supervisor_id": "SUP056",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.655,
+          "C": 0.703,
+          "E": 0.562,
+          "A": 0.668,
+          "N": 0.535
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.20952,
+          28.630135
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C057",
+        "supervisor_id": "SUP057",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.672,
+          "C": 0.694,
+          "E": 0.586,
+          "A": 0.7,
+          "N": 0.513
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.23125,
+          28.631378
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C058",
+        "supervisor_id": "SUP058",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.64,
+          "C": 0.709,
+          "E": 0.541,
+          "A": 0.71,
+          "N": 0.514
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.180175,
+          28.600095
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C059",
+        "supervisor_id": "SUP059",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.688,
+          "C": 0.711,
+          "E": 0.59,
+          "A": 0.673,
+          "N": 0.522
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.207983,
+          28.618932
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C060",
+        "supervisor_id": "SUP060",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.668,
+          "C": 0.692,
+          "E": 0.575,
+          "A": 0.664,
+          "N": 0.535
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.215515,
+          28.647096
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C061",
+        "supervisor_id": "SUP061",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.674,
+          "C": 0.703,
+          "E": 0.535,
+          "A": 0.697,
+          "N": 0.541
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.219894,
+          28.64698
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C062",
+        "supervisor_id": "SUP062",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.666,
+          "C": 0.669,
+          "E": 0.572,
+          "A": 0.677,
+          "N": 0.509
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.214424,
+          28.646347
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C063",
+        "supervisor_id": "SUP063",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.66,
+          "C": 0.692,
+          "E": 0.598,
+          "A": 0.675,
+          "N": 0.531
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.270232,
+          28.638281
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C064",
+        "supervisor_id": "SUP064",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.663,
+          "C": 0.692,
+          "E": 0.609,
+          "A": 0.671,
+          "N": 0.538
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.259919,
+          28.633441
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C065",
+        "supervisor_id": "SUP065",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.658,
+          "C": 0.681,
+          "E": 0.571,
+          "A": 0.687,
+          "N": 0.519
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.243456,
+          28.650646
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C066",
+        "supervisor_id": "SUP066",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.657,
+          "C": 0.709,
+          "E": 0.571,
+          "A": 0.688,
+          "N": 0.523
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.203172,
+          28.611897
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C067",
+        "supervisor_id": "SUP067",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.645,
+          "C": 0.69,
+          "E": 0.59,
+          "A": 0.695,
+          "N": 0.531
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.210245,
+          28.610241
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C068",
+        "supervisor_id": "SUP068",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.657,
+          "C": 0.701,
+          "E": 0.541,
+          "A": 0.7,
+          "N": 0.545
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.245806,
+          28.614095
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C069",
+        "supervisor_id": "SUP069",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.683,
+          "C": 0.703,
+          "E": 0.611,
+          "A": 0.684,
+          "N": 0.489
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.215999,
+          28.646643
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C070",
+        "supervisor_id": "SUP070",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.678,
+          "C": 0.712,
+          "E": 0.591,
+          "A": 0.698,
+          "N": 0.521
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.230846,
+          28.648852
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C071",
+        "supervisor_id": "SUP071",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.669,
+          "C": 0.692,
+          "E": 0.588,
+          "A": 0.689,
+          "N": 0.548
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.182827,
+          28.569576
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C072",
+        "supervisor_id": "SUP072",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.65,
+          "C": 0.695,
+          "E": 0.589,
+          "A": 0.704,
+          "N": 0.526
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.21184,
+          28.622287
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C073",
+        "supervisor_id": "SUP073",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.637,
+          "C": 0.69,
+          "E": 0.575,
+          "A": 0.686,
+          "N": 0.537
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.240624,
+          28.632002
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C074",
+        "supervisor_id": "SUP074",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.643,
+          "C": 0.708,
+          "E": 0.559,
+          "A": 0.673,
+          "N": 0.508
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.221946,
+          28.618477
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C075",
+        "supervisor_id": "SUP075",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.658,
+          "C": 0.708,
+          "E": 0.562,
+          "A": 0.652,
+          "N": 0.529
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.208684,
+          28.618064
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C076",
+        "supervisor_id": "SUP076",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.661,
+          "C": 0.71,
+          "E": 0.549,
+          "A": 0.67,
+          "N": 0.554
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.21983,
+          28.647898
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C077",
+        "supervisor_id": "SUP077",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.643,
+          "C": 0.7,
+          "E": 0.601,
+          "A": 0.677,
+          "N": 0.508
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.206871,
+          28.59918
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C078",
+        "supervisor_id": "SUP078",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.651,
+          "C": 0.689,
+          "E": 0.606,
+          "A": 0.668,
+          "N": 0.529
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.200846,
+          28.600483
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C079",
+        "supervisor_id": "SUP079",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.652,
+          "C": 0.71,
+          "E": 0.61,
+          "A": 0.673,
+          "N": 0.534
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.211624,
+          28.61961
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C080",
+        "supervisor_id": "SUP080",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.665,
+          "C": 0.68,
+          "E": 0.59,
+          "A": 0.676,
+          "N": 0.523
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.189817,
+          28.566463
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C081",
+        "supervisor_id": "SUP081",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.631,
+          "C": 0.697,
+          "E": 0.597,
+          "A": 0.687,
+          "N": 0.521
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.213048,
+          28.619155
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C082",
+        "supervisor_id": "SUP082",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.641,
+          "C": 0.704,
+          "E": 0.556,
+          "A": 0.707,
+          "N": 0.494
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.211571,
+          28.649435
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C083",
+        "supervisor_id": "SUP083",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.621,
+          "C": 0.696,
+          "E": 0.555,
+          "A": 0.701,
+          "N": 0.523
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.230257,
+          28.631274
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C084",
+        "supervisor_id": "SUP084",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.669,
+          "C": 0.718,
+          "E": 0.579,
+          "A": 0.679,
+          "N": 0.509
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.249321,
+          28.632233
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C085",
+        "supervisor_id": "SUP085",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.655,
+          "C": 0.678,
+          "E": 0.595,
+          "A": 0.685,
+          "N": 0.496
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.220687,
+          28.618681
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C086",
+        "supervisor_id": "SUP086",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.663,
+          "C": 0.683,
+          "E": 0.61,
+          "A": 0.683,
+          "N": 0.524
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.229961,
+          28.622063
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C087",
+        "supervisor_id": "SUP087",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.627,
+          "C": 0.681,
+          "E": 0.574,
+          "A": 0.686,
+          "N": 0.517
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.240405,
+          28.661746
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C088",
+        "supervisor_id": "SUP088",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.633,
+          "C": 0.698,
+          "E": 0.586,
+          "A": 0.654,
+          "N": 0.506
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.219468,
+          28.631696
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C089",
+        "supervisor_id": "SUP089",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.63,
+          "C": 0.713,
+          "E": 0.547,
+          "A": 0.664,
+          "N": 0.496
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.239264,
+          28.650712
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C090",
+        "supervisor_id": "SUP090",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.651,
+          "C": 0.718,
+          "E": 0.586,
+          "A": 0.642,
+          "N": 0.525
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.217954,
+          28.644432
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C091",
+        "supervisor_id": "SUP091",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.652,
+          "C": 0.715,
+          "E": 0.609,
+          "A": 0.692,
+          "N": 0.536
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.211747,
+          28.631491
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C092",
+        "supervisor_id": "SUP092",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.635,
+          "C": 0.682,
+          "E": 0.563,
+          "A": 0.688,
+          "N": 0.515
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.191751,
+          28.613301
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C093",
+        "supervisor_id": "SUP093",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.667,
+          "C": 0.688,
+          "E": 0.584,
+          "A": 0.696,
+          "N": 0.55
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.237746,
+          28.622955
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C094",
+        "supervisor_id": "SUP094",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.65,
+          "C": 0.674,
+          "E": 0.581,
+          "A": 0.681,
+          "N": 0.514
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.20434,
+          28.622366
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C095",
+        "supervisor_id": "SUP095",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.641,
+          "C": 0.696,
+          "E": 0.619,
+          "A": 0.657,
+          "N": 0.54
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.233491,
+          28.644558
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C096",
+        "supervisor_id": "SUP096",
+        "zone": "ZONE_B",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.672,
+          "C": 0.706,
+          "E": 0.584,
+          "A": 0.707,
+          "N": 0.473
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.167671,
+          28.587172
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C097",
+        "supervisor_id": "SUP097",
+        "zone": "ZONE_C",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.639,
+          "C": 0.716,
+          "E": 0.572,
+          "A": 0.692,
+          "N": 0.511
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.214385,
+          28.597263
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C098",
+        "supervisor_id": "SUP098",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.641,
+          "C": 0.718,
+          "E": 0.576,
+          "A": 0.652,
+          "N": 0.506
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.205737,
+          28.607429
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C099",
+        "supervisor_id": "SUP099",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.654,
+          "C": 0.705,
+          "E": 0.57,
+          "A": 0.679,
+          "N": 0.498
+        }
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.200385,
+          28.619708
+        ]
+      },
+      "properties": {
+        "feature_type": "Neighborhood Cohort Node Point",
+        "cohort_id": "C100",
+        "supervisor_id": "SUP100",
+        "zone": "ZONE_A",
+        "population_size": 50,
+        "ocean_mean_profile": {
+          "O": 0.629,
+          "C": 0.702,
+          "E": 0.578,
+          "A": 0.653,
+          "N": 0.54
+        }
+      }
+    }
+  ]
+}
